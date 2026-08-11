@@ -4,17 +4,17 @@ from pyromod import Client , Message
 import sqlite3
 import random
 
-api_id = 14828457
-api_hash = "4cdb025288d4cb3e8c336d62f8df8db0"
-token = "6476470557:AAHlMYIC1yrm0CDRocxfziwbFXH0-k7nAIc"
+api_id = 0
+api_hash = ""
+token = ""
 
 
 
-admins = [1338404809,6865077973,5396196592]
-channelid = -1002090528662
-force_channel = -1002042841943
-speech_channel = -1002063366066
-cc = -1002028071592
+admins = []
+channelid = 0
+force_channel = 0 
+speech_channel = 0
+cc = 0
 bot_situation = {"bot":"active"}
 
 
